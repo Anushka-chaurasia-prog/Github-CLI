@@ -1,0 +1,11 @@
+target/
+.m2/
+.idea/
+.vscode/
+*.iml
+*.log
+.env
+.env.*
+!/.env.example
+hs_err_pid*
+replay_pid*
