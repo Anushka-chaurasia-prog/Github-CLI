@@ -2,6 +2,11 @@
 
 GitHub Activity Explorer is a Java 21 developer tool that fetches a user's recent public GitHub activity, interprets GitHub Events API responses, and presents the result through both a clean command-line interface and a polished local web dashboard.
 
+<img width="944" height="473" alt="image" src="https://github.com/user-attachments/assets/9a345d29-f8a3-41ad-9ad1-65af24cac82d" />
+<img width="1885" height="952" alt="image" src="https://github.com/user-attachments/assets/1c1c2645-d207-4b6f-92e2-8e4cc2f3b662" />
+
+
+
 ## Features
 
 - CLI command that accepts a GitHub username and prints human-readable activity.
